@@ -1,5 +1,7 @@
 # AccessProof
 
+> **Maintenance moved to Hackathon Lab 2026.** Use the [maintained source](https://github.com/fuyoupeng2007/hackathon-lab-2026/tree/main/projects/accessproof) and the [current demo](https://fuyoupeng2007.github.io/hackathon-lab-2026/projects/accessproof/). This repository and its original demo are kept for existing links.
+
 Offline HTML accessibility preflight for small community website teams. Paste source, inspect element evidence and repair patterns, record review decisions, rescan changed source, and export a portable review.
 
 ## Try it
